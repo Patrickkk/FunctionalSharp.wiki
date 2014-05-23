@@ -18,7 +18,7 @@ var result = union.Match(
 ```
 In this example the result will hold a value of -1.
 
-### simple IEnumerable usage
+### DiscriminatedUnionList
 todo
 
 ### best practices
