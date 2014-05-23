@@ -6,11 +6,11 @@ Here i will explain how to use this librairy with some simple examples.
 
 ### simple usage
 To create a discriminated union you can use the constructor.
-``` csharp
+```csharp
 var union = new DiscriminatedUnion<string, int>("string");
 ```
 now that you hav a discriminated union you can use the Match method. It comes with 2 overloads: one that executes an action, and one that executes a function. In the example below we use the function overload
-``` csharp
+```csharp
 var union = new DiscriminatedUnion<string, int>("string");
 var result = union.Match(
     stringValue => -1,
@@ -24,7 +24,7 @@ todo
 ### best practices
 use "named unions" for types that are used multiple times.
 
-``` csharp
+```csharp
 public class NamedUnion : DiscriminatedUnion<string, int>
 {
     public NamedUnion(int value) : base(value) { }
