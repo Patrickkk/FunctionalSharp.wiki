@@ -24,8 +24,8 @@ You can use the merge methods in the DiscriminatedUnionsNamespace to create disc
 ```csharp
 var stringEnumerable = new string[] { "string1", "string2" };
 var merged = stringEnumerable.Merge(new int[] { 1, 2, 3 });
-           merged.Match(stringItem => ActionForString(stringItem),
-                         intItem => ActionForInt(intItem));
+merged.Match(stringItem => ActionForString(stringItem),
+             intItem => ActionForInt(intItem));
 ```
 The above example creates an IEumerable of Discriminatedunions from 2 IEnumerables. after the creation you can use the Match method to Match specific types.
 
