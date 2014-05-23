@@ -18,8 +18,18 @@ var result = union.Match(
 ```
 In this example the result will hold a value of -1.
 
-### DiscriminatedUnionList
-todo
+### Collections
+When using collections with disciminatedunions you get the most out of discriminated unions. 
+You can use the merge methods in the DiscriminatedUnionsNamespace to create discripminatedunions from existing IEnumerables if you want.
+```csharp
+var stringEnumerable = new string[] { "string1", "string2" };
+var merged = stringEnumerable.Merge(new int[] { 1, 2, 3 });
+           merged.Match(stringItem => ActionForString(stringItem),
+                         intItem => ActionForInt(intItem));
+```
+The above example creates an IEumerable of Discriminatedunions from 2 IEnumerables. after the creation you can use the Match method to Match specific types.
+
+To easily work with lists of discriminated unions you can use the DiscriminatedUnionList
 
 ### best practices
 use "named unions" for types that are used multiple times.
