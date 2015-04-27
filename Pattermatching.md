@@ -4,7 +4,7 @@ Pattern matching is an alternative to the usual if/else structure, especially fo
 
 ## collections
 
-simple filtering and transforming based on conditions is already possible with Linq using select and where, however when filtering and transforming for multiple conditions. 
+simple filtering and transforming based on conditions is already possible with Linq using select and where, however when filtering and transforming for multiple conditions this can become a hard to read mess. 
 
 TODO Example(s)
 
