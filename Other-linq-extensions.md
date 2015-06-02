@@ -1,0 +1,1 @@
+The Functionalsharp librairy also contains some other linq extensions that can be usefull to anyone, even if your not using the other parts of Functionalsharp. This will be an ever growing collection of additional usefull Linq extensions.
