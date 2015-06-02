@@ -1,5 +1,3 @@
-# Pattern matching
-
 Pattern matching is an alternative to the usual if/else structure, especially for collections it provides a clear way to filter and transform data.
 
 ## collections
