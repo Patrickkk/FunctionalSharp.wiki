@@ -1,5 +1,3 @@
-# Option Types
-
 Option types allow you to clearly specify that a function or argument passed can be Null. This is especially powerfull combined with [Fody.NullGuard](https://github.com/Fody/NullGuard) to eliminate Nullreference exceptions all together.
 
 ## Using option types
